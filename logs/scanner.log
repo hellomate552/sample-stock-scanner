@@ -1987,3 +1987,25 @@
 2026-12-23 00:53:39,609 [INFO] [Screener 2 (No $1 Move Limit)] Saved TradingView importable text watchlist to /home/runner/work/sample-stock-scanner/sample-stock-scanner/Screener_2_No_Dollar1_Limit/Chris_Moody_Watchlists/2026-12-22_TradingView_Watchlist.txt
 2026-12-23 00:53:39,610 [INFO] 
 === All Screeners Completed Successfully ===
+2026-12-24 01:00:23,803 [INFO] ==================================================
+2026-12-24 01:00:23,803 [INFO] === Dual Chris Moody Stock Scanner Started ===
+2026-12-24 01:00:23,803 [INFO] Current US Eastern Time (NY): 2026-12-23 20:00:23 EDT/EST
+2026-12-24 01:00:23,803 [INFO] ==================================================
+2026-12-24 01:00:23,804 [INFO] 
+--- Running Screener 1 (With $1 Move) ---
+2026-12-24 01:00:23,804 [INFO] Querying TradingView Screener API (with >= $1 move filter)...
+2026-12-24 01:00:24,061 [INFO] [Screener 1 (With $1 Move)] Saved 37 stocks to /home/runner/work/sample-stock-scanner/sample-stock-scanner/Screener_1_With_Dollar1_Move/Chris_Moody_Daily_Scans/2026-12-23_Scan.xlsx
+2026-12-24 01:00:24,061 [INFO] [Screener 1 (With $1 Move)] Analyzing 40 historical daily scans...
+2026-12-24 01:00:24,288 [INFO] [Screener 1 (With $1 Move)] Dynamic Threshold Applied: Needs >= 10 occurrences (out of 40 days)
+2026-12-24 01:00:24,293 [INFO] [Screener 1 (With $1 Move)] Saved Watchlist with 6 stocks to /home/runner/work/sample-stock-scanner/sample-stock-scanner/Screener_1_With_Dollar1_Move/Chris_Moody_Watchlists/2026-12-23_Watchlist.xlsx
+2026-12-24 01:00:24,293 [INFO] [Screener 1 (With $1 Move)] Saved TradingView importable text watchlist to /home/runner/work/sample-stock-scanner/sample-stock-scanner/Screener_1_With_Dollar1_Move/Chris_Moody_Watchlists/2026-12-23_TradingView_Watchlist.txt
+2026-12-24 01:00:24,293 [INFO] 
+--- Running Screener 2 (No $1 Move Limit) ---
+2026-12-24 01:00:24,293 [INFO] Querying TradingView Screener API (WITHOUT $1 move constraint)...
+2026-12-24 01:00:24,416 [INFO] [Screener 2 (No $1 Move Limit)] Saved 133 stocks to /home/runner/work/sample-stock-scanner/sample-stock-scanner/Screener_2_No_Dollar1_Limit/Chris_Moody_Daily_Scans/2026-12-23_Scan.xlsx
+2026-12-24 01:00:24,416 [INFO] [Screener 2 (No $1 Move Limit)] Analyzing 40 historical daily scans...
+2026-12-24 01:00:24,864 [INFO] [Screener 2 (No $1 Move Limit)] Dynamic Threshold Applied: Needs >= 10 occurrences (out of 40 days)
+2026-12-24 01:00:24,872 [INFO] [Screener 2 (No $1 Move Limit)] Saved Watchlist with 148 stocks to /home/runner/work/sample-stock-scanner/sample-stock-scanner/Screener_2_No_Dollar1_Limit/Chris_Moody_Watchlists/2026-12-23_Watchlist.xlsx
+2026-12-24 01:00:24,872 [INFO] [Screener 2 (No $1 Move Limit)] Saved TradingView importable text watchlist to /home/runner/work/sample-stock-scanner/sample-stock-scanner/Screener_2_No_Dollar1_Limit/Chris_Moody_Watchlists/2026-12-23_TradingView_Watchlist.txt
+2026-12-24 01:00:24,872 [INFO] 
+=== All Screeners Completed Successfully ===
