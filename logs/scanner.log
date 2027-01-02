@@ -2135,3 +2135,19 @@
 2027-01-01 01:45:01,022 [INFO] [Screener 2 (No $1 Move Limit)] Saved TradingView importable text watchlist to /home/runner/work/sample-stock-scanner/sample-stock-scanner/Screener_2_No_Dollar1_Limit/Chris_Moody_Watchlists/2026-12-31_TradingView_Watchlist.txt
 2027-01-01 01:45:01,023 [INFO] 
 === All Screeners Completed Successfully ===
+2027-01-02 01:45:46,669 [INFO] ==================================================
+2027-01-02 01:45:46,670 [INFO] === Dual Chris Moody Stock Scanner Started ===
+2027-01-02 01:45:46,670 [INFO] Current US Eastern Time (NY): 2027-01-01 20:45:46 EDT/EST
+2027-01-02 01:45:46,670 [INFO] ==================================================
+2027-01-02 01:45:46,670 [INFO] 
+--- Running Screener 1 (With $1 Move) ---
+2027-01-02 01:45:46,670 [INFO] Querying TradingView Screener API (with >= $1 move filter)...
+2027-01-02 01:45:46,876 [INFO] Fetched data matches previous scan (2026-12-31_Scan.xlsx). Market closed (US Holiday).
+2027-01-02 01:45:46,877 [INFO] [Screener 1 (With $1 Move)] Skipping file creation to avoid duplicate market data on non-trading day/holiday.
+2027-01-02 01:45:46,877 [INFO] 
+--- Running Screener 2 (No $1 Move Limit) ---
+2027-01-02 01:45:46,877 [INFO] Querying TradingView Screener API (WITHOUT $1 move constraint)...
+2027-01-02 01:45:47,014 [INFO] Fetched data matches previous scan (2026-12-31_Scan.xlsx). Market closed (US Holiday).
+2027-01-02 01:45:47,014 [INFO] [Screener 2 (No $1 Move Limit)] Skipping file creation to avoid duplicate market data on non-trading day/holiday.
+2027-01-02 01:45:47,014 [INFO] 
+=== All Screeners Completed Successfully ===
